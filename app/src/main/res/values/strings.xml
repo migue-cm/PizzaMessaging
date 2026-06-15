@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pizza Grid</string>
+    <string name="pizza_margherita">Margherita</string>
+    <string name="pizza_pepperoni">Pepperoni</string>
+    <string name="pizza_hawaiana">Hawaiana</string>
+</resources>

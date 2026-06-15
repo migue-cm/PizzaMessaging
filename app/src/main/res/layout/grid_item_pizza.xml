@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_pizza_card"
+    android:padding="8dp"
+    android:gravity="center">
+
+    <!-- Imagen de la pizza -->
+    <ImageView
+        android:id="@+id/imgPizza"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:scaleType="centerCrop"
+        android:background="@color/fondo_imagen"
+        android:contentDescription="Imagen de pizza"/>
+
+    <!-- Nombre de la pizza -->
+    <TextView
+        android:id="@+id/tvNombrePizza"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pizza"
+        android:textColor="@color/blanco"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="8dp"
+        android:paddingBottom="4dp"/>
+
+</LinearLayout>
