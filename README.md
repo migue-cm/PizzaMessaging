@@ -13,7 +13,7 @@ La aplicación recibe mensajes enviados desde Firebase y los muestra al usuario 
 
 ---
 
-## 🚀 Características
+## 📌 Características
 
 - Integración con Firebase Cloud Messaging (FCM).
 - Recepción de notificaciones push en tiempo real.
